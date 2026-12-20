@@ -14,124 +14,263 @@
       content="Small open source tools for Mac, local AI, and AI agents."
     />
     <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
     <main class="container">
-      <header class="hero">
-        <div class="badge">FDE 9–5 · Builder 24/7</div>
-        <h1>oldmonk <span class="handle">@Bcraavi</span></h1>
-        <p class="intro">
-          I build small open source tools I wish existed — mostly Mac apps,
-          local AI workflows, and agent experiments.
-        </p>
-        <nav class="links" aria-label="Primary links">
-          <a href="https://x.com/Bcraavi" target="_blank" rel="noreferrer"
-            >Follow on X ↗</a
+      <!-- Top bar -->
+      <header class="topbar">
+        <a class="brand" href="#">
+          <span class="dot"></span>
+          <span>bcraavi</span>
+        </a>
+        <nav class="topbar-links" aria-label="Social links">
+          <a href="https://github.com/bcraavi" target="_blank" rel="noreferrer"
+            >github</a
           >
-          <a
-            href="https://github.com/bcraavi"
-            target="_blank"
-            rel="noreferrer"
-            class="secondary"
-            >GitHub ↗</a
+          <a href="https://x.com/Bcraavi" target="_blank" rel="noreferrer"
+            >x / twitter</a
           >
         </nav>
       </header>
 
-      <section class="projects" aria-labelledby="projects-heading">
-        <div class="section-head">
-          <h2 id="projects-heading">Open Source Builds</h2>
-          <p>One new project shared every weekend. Feedback & PRs welcome.</p>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="status-pill">
+          <span class="pulse"></span>
+          <span>shipping 1 open source build every weekend</span>
         </div>
 
-        <div class="grid">
-          <article class="card featured">
-            <div class="card-top">
-              <span class="tag">Featured · Mac App</span>
-              <span class="status">This weekend</span>
+        <h1>
+          Building small tools I wish existed for
+          <em>Mac &amp; local AI.</em>
+        </h1>
+
+        <p class="intro">
+          I'm <strong>oldmonk</strong> (<a
+            href="https://x.com/Bcraavi"
+            target="_blank"
+            rel="noreferrer"
+            >@Bcraavi</a
+          >) — forward deployed engineer 9–5, tinkering on native macOS apps,
+          local models, and weird agent workflows after hours.
+        </p>
+
+        <div class="cta-row">
+          <a
+            class="btn btn-primary"
+            href="https://x.com/Bcraavi"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Follow on X <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/bcraavi"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Browse GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Bento Grid -->
+      <section class="section" aria-labelledby="builds-heading">
+        <div class="section-head">
+          <h2 id="builds-heading">
+            <span class="mono">01 /</span> Open Source Builds
+          </h2>
+          <span class="mono muted">public repos · feedback welcome</span>
+        </div>
+
+        <div class="bento">
+          <!-- Featured wide card -->
+          <article class="card card-wide card-featured" data-spotlight>
+            <div class="card-header">
+              <div class="chips">
+                <span class="chip chip-live">This weekend</span>
+                <span class="chip">macOS</span>
+                <span class="chip">SwiftUI</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
             </div>
             <h3>OpenFanControl</h3>
             <p>
-              A free, open-source Mac app to monitor temps and control your fans
-              with smart auto-cooling when your laptop gets loud or hot. Built
-              because basic fan control shouldn't cost money.
+              Got tired of paying for basic Mac fan control apps, so I built my
+              own native app to monitor temps and control fan speeds with smart
+              auto-cooling when things get loud or hot.
             </p>
-            <a
-              class="card-link"
-              href="https://github.com/bcraavi/OpenFanControl"
-              target="_blank"
-              rel="noreferrer"
-              >github.com/bcraavi/OpenFanControl →</a
-            >
+            <div class="card-foot">
+              <span class="mono repo">bcraavi/OpenFanControl</span>
+              <a
+                class="stretched-link"
+                href="https://github.com/bcraavi/OpenFanControl"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="OpenFanControl on GitHub"
+              ></a>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card-top">
-              <span class="tag">AI Agents · CLI</span>
+          <!-- Card 2 -->
+          <article class="card" data-spotlight>
+            <div class="card-header">
+              <div class="chips">
+                <span class="chip">AI Agents</span>
+                <span class="chip">CLI</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
             </div>
             <h3>AI Roundtable</h3>
             <p>
-              Run one command and have Claude, Codex, Gemini, and local models
-              review your project and debate the tradeoffs together.
+              One command to have Claude, Codex, Gemini, and local models review
+              your code and debate the tradeoffs with each other.
             </p>
-            <a
-              class="card-link"
-              href="https://github.com/bcraavi/ai_roundtable"
-              target="_blank"
-              rel="noreferrer"
-              >github.com/bcraavi/ai_roundtable →</a
-            >
+            <div class="card-foot">
+              <span class="mono repo">bcraavi/ai_roundtable</span>
+              <a
+                class="stretched-link"
+                href="https://github.com/bcraavi/ai_roundtable"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="AI Roundtable on GitHub"
+              ></a>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card-top">
-              <span class="tag">Local AI · Apple Silicon</span>
+          <!-- Card 3 -->
+          <article class="card" data-spotlight>
+            <div class="card-header">
+              <div class="chips">
+                <span class="chip">Local AI</span>
+                <span class="chip">Apple Silicon</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
             </div>
             <h3>Voice Memo Transcriber</h3>
             <p>
-              Turns audio files into speaker-labeled, searchable transcripts
+              Turns recordings into speaker-labeled, searchable transcripts
               entirely on your Mac. Zero cloud uploads.
             </p>
-            <a
-              class="card-link"
-              href="https://github.com/bcraavi/voice-memo-transcriber"
-              target="_blank"
-              rel="noreferrer"
-              >github.com/bcraavi/voice-memo-transcriber →</a
-            >
+            <div class="card-foot">
+              <span class="mono repo">bcraavi/voice-memo-transcriber</span>
+              <a
+                class="stretched-link"
+                href="https://github.com/bcraavi/voice-memo-transcriber"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Voice Memo Transcriber on GitHub"
+              ></a>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card-top">
-              <span class="tag">Open Source · Editor</span>
+          <!-- Card 4 -->
+          <article class="card card-wide" data-spotlight>
+            <div class="card-header">
+              <div class="chips">
+                <span class="chip">Open Source</span>
+                <span class="chip">Plugins</span>
+              </div>
+              <span class="arrow" aria-hidden="true">↗</span>
             </div>
             <h3>OpenDesk</h3>
             <p>
-              A fast, extensible document editor with a plugin system so people
-              can tailor it to their own workflow or field.
+              An open-source document editor with a plugin system so people can
+              shape it into whatever tool their workflow or field actually
+              needs.
             </p>
-            <a
-              class="card-link"
-              href="https://github.com/bcraavi/opendesk-final"
-              target="_blank"
-              rel="noreferrer"
-              >github.com/bcraavi/opendesk-final →</a
-            >
+            <div class="card-foot">
+              <span class="mono repo">bcraavi/opendesk-final</span>
+              <a
+                class="stretched-link"
+                href="https://github.com/bcraavi/opendesk-final"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="OpenDesk on GitHub"
+              ></a>
+            </div>
           </article>
         </div>
       </section>
 
+      <!-- Weekend Drop Schedule / Terminal block -->
+      <section class="section" aria-labelledby="schedule-heading">
+        <div class="section-head">
+          <h2 id="schedule-heading">
+            <span class="mono">02 /</span> Weekend Drop Log
+          </h2>
+          <span class="mono muted">est · sat/sun</span>
+        </div>
+
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="t-dot"></span>
+            <span class="t-dot"></span>
+            <span class="t-dot"></span>
+            <span class="mono terminal-title">~/builds/roadmap</span>
+          </div>
+          <ul class="log-list mono">
+            <li class="log-active">
+              <span class="log-tag">[live]</span>
+              <span class="log-name">OpenFanControl</span>
+              <span class="log-meta">native mac fan + temp control</span>
+            </li>
+            <li>
+              <span class="log-tag">[next]</span>
+              <span class="log-name">AI Roundtable</span>
+              <span class="log-meta">multi-agent code review cli</span>
+            </li>
+            <li>
+              <span class="log-tag">[jan 09]</span>
+              <span class="log-name">Voice Memo Transcriber</span>
+              <span class="log-meta">local speaker-aware transcripts</span>
+            </li>
+            <li>
+              <span class="log-tag">[jan 16]</span>
+              <span class="log-name">OpenDesk</span>
+              <span class="log-meta">extensible doc editor + plugins</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <footer class="footer">
-        <p>
-          Found a bug or have an idea for any of these? Reply on
-          <a href="https://x.com/Bcraavi" target="_blank" rel="noreferrer">X</a>
-          or open an issue on
-          <a href="https://github.com/bcraavi" target="_blank" rel="noreferrer"
-            >GitHub</a
-          >.
-        </p>
+        <div class="footer-left">
+          <p>
+            Spotted a bug or want a feature in any of these? Tell me on
+            <a href="https://x.com/Bcraavi" target="_blank" rel="noreferrer"
+              >X</a
+            >
+            or open an issue on
+            <a href="https://github.com/bcraavi" target="_blank" rel="noreferrer"
+              >GitHub</a
+            >.
+          </p>
+        </div>
+        <span class="mono footer-tag">@Bcraavi · 2026</span>
       </footer>
     </main>
+
+    <script>
+      document.querySelectorAll("[data-spotlight]").forEach((card) => {
+        card.addEventListener("pointermove", (e) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+          card.style.setProperty("--my", `${e.clientY - r.top}px`);
+        });
+      });
+    </script>
   </body>
 </html>
